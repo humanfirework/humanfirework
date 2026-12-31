@@ -1,33 +1,27 @@
-<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@e4073e66d25e2eb7ba25cb48e951505bbc409321/assets/banner.svg" width="100%" alt="LuxCordis · @humanfirework — This heart is luminous; what more is there to say?" />
+<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@b2837b663405ce23cf5c437ba8bacf95c6647791/assets/banner.svg" width="100%" alt="LuxCordis · @humanfirework — This heart is luminous; what more is there to say?" />
 
 Automation student. I build small, local-first tools for the desktop — C#, Rust and TypeScript — and spend the rest of my time in Blender, machine vision and solo indie game development with Godot and Unreal Engine 5.
 
-Right now I'm working on [**FlowWheel**](https://github.com/humanfirework/FlowWheel), [**Paperkit**](https://github.com/humanfirework/Paperkit) and [**OmniMath-Pro**](https://github.com/humanfirework/OmniMath-Pro).
+Right now I'm working on [**FlowWheel**](https://github.com/humanfirework/FlowWheel) and [**OmniMath-Pro**](https://github.com/humanfirework/OmniMath-Pro).
 
 <details>
 <summary>简体中文</summary>
 
 自动化专业学生。喜欢做本地优先的小工具：C#、Rust、TypeScript；也喜欢用 Blender 做 3D、用 K230 玩机器视觉，最近开始一个人做独立游戏开发（Godot、虚幻 5）。
 
-最近在做 [**FlowWheel**](https://github.com/humanfirework/FlowWheel)、[**Paperkit**](https://github.com/humanfirework/Paperkit) 和 [**OmniMath-Pro**](https://github.com/humanfirework/OmniMath-Pro)。
+最近在做 [**FlowWheel**](https://github.com/humanfirework/FlowWheel) 和 [**OmniMath-Pro**](https://github.com/humanfirework/OmniMath-Pro)。
 
 </details>
 
 <p align="center">
   <a href="https://github.com/humanfirework/FlowWheel">
-    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@e4073e66d25e2eb7ba25cb48e951505bbc409321/assets/project-flowwheel-live.svg" width="100%" alt="FlowWheel — smooth auto-scroll for Windows with inertia and reading mode" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/humanfirework/Paperkit">
-    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@e4073e66d25e2eb7ba25cb48e951505bbc409321/assets/project-paperkit-live.svg" width="100%" alt="Paperkit — local-first toolbox for images, video, audio, PDF and docs" />
+    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@b2837b663405ce23cf5c437ba8bacf95c6647791/assets/project-flowwheel-live.svg" width="100%" alt="FlowWheel — smooth auto-scroll for Windows with inertia and reading mode" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/humanfirework/OmniMath-Pro">
-    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@e4073e66d25e2eb7ba25cb48e951505bbc409321/assets/project-omnimath-live.svg" width="100%" alt="OmniMath-Pro — offline math workbench with plots, solvers and linear algebra" />
+    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@b2837b663405ce23cf5c437ba8bacf95c6647791/assets/project-omnimath-live.svg" width="100%" alt="OmniMath-Pro — offline math workbench with plots, solvers and linear algebra" />
   </a>
 </p>
 
@@ -49,7 +43,7 @@ Right now I'm working on [**FlowWheel**](https://github.com/humanfirework/FlowWh
 
 ### AI 搭档 · AI tools
 
-<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@e4073e66d25e2eb7ba25cb48e951505bbc409321/assets/ai-tools.svg" width="480" alt="Codex, Claude Code, Gemini, DeepSeek, Copilot" />
+<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@b2837b663405ce23cf5c437ba8bacf95c6647791/assets/ai-tools.svg" width="480" alt="Codex, Claude Code, Gemini, DeepSeek, Copilot" />
 
 ### 贡献 · Contributions
 
