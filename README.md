@@ -34,10 +34,10 @@ Right now I'm working on [**FlowWheel**](https://github.com/humanfirework/FlowWh
 ### 工具箱 · Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 520px)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=dark&amp;perline=7" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=dark&amp;perline=14" />
-  <source media="(max-width: 520px)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=light&amp;perline=7" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=light&amp;perline=14" width="707" alt="C, C++, C#, .NET, Python, Rust, TypeScript, React, Next.js, Blender, Linux, Git, GitHub, VS Code" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 520px)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cdotnet%2Cpython%2Crust%2Cts%2Creact%2Cnextjs%2Cblender%2Clinux%2Cgit%2Cgithub%2Cvscode&amp;theme=dark&amp;perline=7" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cdotnet%2Cpython%2Crust%2Cts%2Creact%2Cnextjs%2Cblender%2Clinux%2Cgit%2Cgithub%2Cvscode&amp;theme=dark&amp;perline=14" />
+  <source media="(max-width: 520px)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cdotnet%2Cpython%2Crust%2Cts%2Creact%2Cnextjs%2Cblender%2Clinux%2Cgit%2Cgithub%2Cvscode&amp;theme=light&amp;perline=7" />
+  <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cdotnet%2Cpython%2Crust%2Cts%2Creact%2Cnextjs%2Cblender%2Clinux%2Cgit%2Cgithub%2Cvscode&amp;theme=light&amp;perline=14" width="707" alt="C, C++, C#, .NET, Python, Rust, TypeScript, React, Next.js, Blender, Linux, Git, GitHub, VS Code" />
 </picture>
 
 ### AI 搭档 · AI tools
