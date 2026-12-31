@@ -1,4 +1,4 @@
-<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@800b59b72796fe105d9bc82c4374c3be3400f7a3/assets/banner.svg" width="100%" alt="LuxCordis · @humanfirework — This heart is luminous; what more is there to say?" />
+<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@9c78f774360279edd9529fe205be57c609ae6ecb/assets/banner.svg" width="100%" alt="LuxCordis · @humanfirework — This heart is luminous; what more is there to say?" />
 
 Automation student. I build small, local-first tools for the desktop — C#, Rust and TypeScript — and spend the rest of my time in Blender, machine vision and solo indie game development with Godot and Unreal Engine 5.
 
@@ -15,19 +15,19 @@ Right now I'm working on [**FlowWheel**](https://github.com/humanfirework/FlowWh
 
 <p align="center">
   <a href="https://github.com/humanfirework/FlowWheel">
-    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@800b59b72796fe105d9bc82c4374c3be3400f7a3/assets/project-flowwheel-live.svg" width="100%" alt="FlowWheel — smooth auto-scroll for Windows with inertia and reading mode" />
+    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@9c78f774360279edd9529fe205be57c609ae6ecb/assets/project-flowwheel-live.svg" width="100%" alt="FlowWheel — smooth auto-scroll for Windows with inertia and reading mode" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/humanfirework/Paperkit">
-    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@800b59b72796fe105d9bc82c4374c3be3400f7a3/assets/project-paperkit-live.svg" width="100%" alt="Paperkit — local-first toolbox for images, video, audio, PDF and docs" />
+    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@9c78f774360279edd9529fe205be57c609ae6ecb/assets/project-paperkit-live.svg" width="100%" alt="Paperkit — local-first toolbox for images, video, audio, PDF and docs" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/humanfirework/OmniMath-Pro">
-    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@800b59b72796fe105d9bc82c4374c3be3400f7a3/assets/project-omnimath-live.svg" width="100%" alt="OmniMath-Pro — offline math workbench with plots, solvers and linear algebra" />
+    <img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@9c78f774360279edd9529fe205be57c609ae6ecb/assets/project-omnimath-live.svg" width="100%" alt="OmniMath-Pro — offline math workbench with plots, solvers and linear algebra" />
   </a>
 </p>
 
@@ -49,7 +49,7 @@ Right now I'm working on [**FlowWheel**](https://github.com/humanfirework/FlowWh
 
 ### AI 搭档 · AI tools
 
-<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@800b59b72796fe105d9bc82c4374c3be3400f7a3/assets/ai-tools.svg" width="480" alt="Codex, Claude Code, Gemini, DeepSeek, Copilot" />
+<img src="https://cdn.jsdelivr.net/gh/humanfirework/humanfirework@9c78f774360279edd9529fe205be57c609ae6ecb/assets/ai-tools.svg" width="480" alt="Codex, Claude Code, Gemini, DeepSeek, Copilot" />
 
 ### 贡献 · Contributions
 
