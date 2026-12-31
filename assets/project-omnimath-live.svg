@@ -29,7 +29,7 @@
 <rect x="0.75" y="0.75" width="838.5" height="152.5" rx="16" fill="url(#cglow)"/>
 <rect x="0.75" y="0.75" width="838.5" height="152.5" rx="16" fill="none" stroke="#36285e" stroke-width="1.5"/>
 <rect x="26" y="31" width="3" height="92" rx="1.5" fill="#f0a9c9" opacity=".85"/>
-<text x="42" y="44" class="eb">03 · MATH WORKBENCH</text>
+<text x="42" y="44" class="eb">02 · MATH WORKBENCH</text>
 <text x="42" y="86" class="tt">OmniMath-Pro</text>
 <text x="42" y="110" class="ds">Offline math workbench — plots, solvers, linear algebra.</text>
 <text x="42" y="132" class="tg">Tauri 2  ·  Next.js 16  ·  TypeScript</text>
