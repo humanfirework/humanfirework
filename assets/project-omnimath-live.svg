@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154" role="img" aria-label="OmniMath-Pro">
+<title>OmniMath-Pro — Offline math workbench — plots, solvers, linear algebra.</title>
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#081221"/><stop offset="1" stop-color="#0e1d33"/>
+  </linearGradient>
+  <radialGradient id="cglow" cx=".78" cy=".5" r=".62">
+    <stop offset="0" stop-color="#8fe0b6" stop-opacity=".2"/>
+    <stop offset="1" stop-color="#8fe0b6" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="beambg" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8fe0b6" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#8fe0b6" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#8fe0b6" stop-opacity="0"/>
+  </linearGradient>
+  <style>
+    .eb{font-family:Consolas, 'Courier New', monospace;font-size:12.5px;letter-spacing:3px;fill:#8fe0b6}
+    .tt{font-family:Georgia, 'Times New Roman', serif;font-size:35px;font-weight:700;fill:#f2f7ff;letter-spacing:-.4px}
+    .ds{font-family:Consolas, 'Courier New', monospace;font-size:13.5px;fill:#9db5d8}
+    .tg{font-family:Consolas, 'Courier New', monospace;font-size:12px;letter-spacing:1.4px;fill:#7189ad}
+    .draw{stroke-dasharray:219;stroke-dashoffset:0;animation:draw 4.8s ease-in-out infinite}
+    .dot{animation:dot 4.8s ease-in-out infinite}
+    @keyframes draw{0%{stroke-dashoffset:219}55%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+    @keyframes dot{0%,100%{opacity:.4}55%{opacity:1}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+</defs>
+<rect x="0.75" y="0.75" width="838.5" height="152.5" rx="16" fill="url(#cbg)"/>
+<rect x="0.75" y="0.75" width="838.5" height="152.5" rx="16" fill="url(#cglow)"/>
+<rect x="0.75" y="0.75" width="838.5" height="152.5" rx="16" fill="none" stroke="#2a4166" stroke-width="1.5"/>
+<rect x="26" y="31" width="3" height="92" rx="1.5" fill="#8fe0b6" opacity=".85"/>
+<text x="42" y="44" class="eb">03 · MATH WORKBENCH</text>
+<text x="42" y="86" class="tt">OmniMath-Pro</text>
+<text x="42" y="110" class="ds">Offline math workbench — plots, solvers, linear algebra.</text>
+<text x="42" y="132" class="tg">Tauri 2  ·  Next.js 16  ·  TypeScript</text>
+  <defs><clipPath id="mclip"><rect x="586" y="22" width="224" height="110" rx="12"/></clipPath></defs>
+  <rect x="586" y="22" width="224" height="110" rx="12" fill="#071120" stroke="#2e4a77" stroke-width="1.4"/>
+  <g clip-path="url(#mclip)">
+    <line x1="610" y1="26" x2="610" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="634" y1="26" x2="634" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="658" y1="26" x2="658" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="682" y1="26" x2="682" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="706" y1="26" x2="706" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="730" y1="26" x2="730" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="754" y1="26" x2="754" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="778" y1="26" x2="778" y2="128" stroke="#183154" stroke-width=".8"/>
+    <line x1="590" y1="34" x2="802" y2="34" stroke="#183154" stroke-width=".8"/>
+    <line x1="590" y1="58" x2="802" y2="58" stroke="#183154" stroke-width=".8"/>
+    <line x1="590" y1="82" x2="802" y2="82" stroke="#183154" stroke-width=".8"/>
+    <line x1="590" y1="106" x2="802" y2="106" stroke="#183154" stroke-width=".8"/>
+    <line x1="590" y1="130" x2="802" y2="130" stroke="#183154" stroke-width=".8"/>
+    <line x1="590" y1="106" x2="804" y2="106" stroke="#3d5d8c" stroke-width="1.2"/>
+    <line x1="628" y1="28" x2="628" y2="126" stroke="#3d5d8c" stroke-width="1.2"/>
+    <path class="draw" d="M 602 104 C 618 101 626 76 644 72 C 662 68 674 94 690 92 C 706 90 712 58 734 54 C 752 51 762 62 778 40" fill="none" stroke="#8fe0b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="dot" cx="778" cy="40" r="3.2" fill="#c4f3d6"/>
+    <text x="784" y="56" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#8fe0b6" opacity=".85">f(x)</text>
+  </g>
+</svg>
