@@ -34,10 +34,10 @@ Right now I'm working on [**FlowWheel**](https://github.com/humanfirework/FlowWh
 ### 工具箱 · Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 520px)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&theme=dark&perline=7" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&theme=dark&perline=14" />
-  <source media="(max-width: 520px)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&theme=light&perline=7" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&theme=light&perline=14" width="707" alt="C, C++, C#, .NET, Python, Rust, TypeScript, React, Next.js, Blender, Linux, Git, GitHub, VS Code" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 520px)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=dark&amp;perline=7" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=dark&amp;perline=14" />
+  <source media="(max-width: 520px)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=light&amp;perline=7" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,python,rust,ts,react,nextjs,blender,linux,git,github,vscode&amp;theme=light&amp;perline=14" width="707" alt="C, C++, C#, .NET, Python, Rust, TypeScript, React, Next.js, Blender, Linux, Git, GitHub, VS Code" />
 </picture>
 
 ### AI 搭档 · AI tools
